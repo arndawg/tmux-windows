@@ -130,6 +130,7 @@ static const struct win32_terminfo_entry win32_terminfo[] = {
 	{ "knp",   "\033[6~",              0, 0, 1 },  /* key_npage */
 	{ "kich1", "\033[2~",              0, 0, 1 },  /* key_ic */
 	{ "kcbt",  "\033[Z",               0, 0, 1 },  /* key_btab */
+	{ "kmous", "\033[<",               0, 0, 1 },  /* key_mouse */
 	{ "kf1",   "\033OP",               0, 0, 1 },
 	{ "kf2",   "\033OQ",               0, 0, 1 },
 	{ "kf3",   "\033OR",               0, 0, 1 },
