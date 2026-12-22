@@ -43,6 +43,7 @@ win32_tty_raw_mode(void)
 
 	/* Output: enable VT processing and disable auto newlines. */
 	out_mode = ENABLE_PROCESSED_OUTPUT |
+	    ENABLE_WRAP_AT_EOL_OUTPUT |
 	    ENABLE_VIRTUAL_TERMINAL_PROCESSING |
 	    DISABLE_NEWLINE_AUTO_RETURN;
 
